@@ -1,0 +1,5 @@
+Students/frontend/node_modules/
+Students/backend/.venv/
+Students/backend/src/random_forest_model.pkl
+__MACOSX/
+*.DS_Store
